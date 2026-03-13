@@ -1,0 +1,15 @@
+<mvc:View controllerName="testui5app.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    
+<HBox alignItems="Center" justifyContent="Start" class="sapUiSmallMargin">
+
+        <Label text="Name:" labelFor="txtName"/>
+
+        <Text id="txtName" text="Sudip Mishra" class="sapUiTinyMarginBegin"/>
+
+    </HBox>
+
+    </Page>
+</mvc:View>
